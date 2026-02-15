@@ -1,26 +1,72 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #faf7f2;
+  --foreground: #4a4458;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-sans: var(--font-nunito);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Cream & neutrals */
+  --color-cream: #faf7f2;
+  --color-cream-dark: #f0ebe3;
+  --color-warm-gray: #8e8a95;
+
+  /* Lavender */
+  --color-lavender-50: #f5f0ff;
+  --color-lavender-100: #ede5ff;
+  --color-lavender-200: #d4c4f7;
+  --color-lavender-300: #b8a0e8;
+  --color-lavender-400: #9b7dd9;
+  --color-lavender-500: #7c5cbf;
+
+  /* Soft pink */
+  --color-pink-50: #fff0f3;
+  --color-pink-100: #ffe0e8;
+  --color-pink-200: #ffb8cc;
+  --color-pink-300: #ff8faf;
+  --color-pink-400: #e8709a;
+
+  /* Peach */
+  --color-peach-50: #fff5ee;
+  --color-peach-100: #ffe8d6;
+  --color-peach-200: #ffd4b0;
+  --color-peach-300: #ffb88a;
+
+  /* Sage green */
+  --color-sage-50: #f0f5ee;
+  --color-sage-100: #dbe8d4;
+  --color-sage-200: #b8d4a8;
+  --color-sage-300: #8fbc78;
+  --color-sage-400: #6da354;
+
+  /* Soft coral (never red) */
+  --color-coral-50: #fff3ee;
+  --color-coral-100: #ffe0d0;
+  --color-coral-200: #ffcab3;
+  --color-coral-300: #ffad8f;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-nunito), sans-serif;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
 }
